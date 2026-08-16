@@ -1,0 +1,20 @@
+node_modules/
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+data/backups/
+uploads/
+*.log
+.env
+
+# Captured emails. Every message the portal would have sent is kept here in
+# full: students' names, addresses, and the learning-portal passwords issued
+# to them. Git keeps history, so one commit puts those in every clone forever.
+data/outbox/
+
+# Working spreadsheets for the register: real names, phone numbers and fees.
+import-students.csv
+import-batches.csv
+import-staff.csv
+fee-concessions.csv
